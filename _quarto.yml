@@ -5,28 +5,49 @@ project:
 lang: ko
 
 book:
-  title: "데이터사이언스"
-  author: "이상일"
+  title: "R 활용 데이터사이언스"
+  author: 
+    name: "이상일"
+    orcid: 0000-0002-5342-9930
+    email: "si_lee@snu.ac.kr"
+    url: "https://sangillee.snu.ac.kr/"
+    affiliation: 
+      name: "서울대학교 지리교육과"
+      url: "https://geoedu.snu.ac.kr/"
+      city: Seoul
+      country: South Korea
   date: last-modified
+  search: true
   bread-crumbs: false
+  back-to-top-navigation: true
   chapters:
     - index.qmd
     - part: part_1.qmd
       chapters: 
-        - 1_1_R.qmd
+        - 1_1_R_IDE.qmd
+        - 1_2_R_Basics.qmd
     - part: part_2.qmd
       chapters: 
-        - 2_1_shiny.qmd
-        - 2_2.qmd
-
-lightbox: false
+        - 2_1_Overview.qmd
+        - 2_2_Import.qmd
+        - 2_3_Tidy.qmd
+        - 2_4_Transform.qmd
+        - 2_5_Visualize.qmd
+        - 2_7_Communicate.qmd
+    - part: part_3.qmd
+      chapters: 
+        - 3_1_Collect.qmd
+        - 3_2_Interactive.qmd
+        - 3_3_Geospatial.qmd
+        - 3_4_Shiny.qmd
+lightbox: true
 
 execute:
   freeze: auto
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, custom_basic_pretendard.scss]
     css: styles.css
     toc: true
 
