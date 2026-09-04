@@ -1,0 +1,87 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "데이터사이언스",
+    "section": "",
+    "text": "서장\n이것은 데이터사이언스 웹북이다. 이상일\n이상일\n이상일\n이상일",
+    "crumbs": [
+      "서장"
+    ]
+  },
+  {
+    "objectID": "part_1.html",
+    "href": "part_1.html",
+    "title": "R과 IDE",
+    "section": "",
+    "text": "이상일\n이상일 이상일 이상일 이상일\n이상일\n이상일",
+    "crumbs": [
+      "R과 IDE"
+    ]
+  },
+  {
+    "objectID": "1_1_R.html",
+    "href": "1_1_R.html",
+    "title": "1  R과 IDE",
+    "section": "",
+    "text": "1.1 Quarto\nQuarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.",
+    "crumbs": [
+      "R과 IDE",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>R과 IDE</span>"
+    ]
+  },
+  {
+    "objectID": "1_1_R.html#running-code",
+    "href": "1_1_R.html#running-code",
+    "title": "1  R과 IDE",
+    "section": "1.2 Running Code",
+    "text": "1.2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed).\n이상일\n이상일 이상일",
+    "crumbs": [
+      "R과 IDE",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>R과 IDE</span>"
+    ]
+  },
+  {
+    "objectID": "part_2.html",
+    "href": "part_2.html",
+    "title": "R과 IDE",
+    "section": "",
+    "text": "이상일\n이상일\n이상일\n이상일\n이상일\n이상일",
+    "crumbs": [
+      "R과 IDE"
+    ]
+  },
+  {
+    "objectID": "2_1_shiny.html",
+    "href": "2_1_shiny.html",
+    "title": "2  R과 IDE",
+    "section": "",
+    "text": "2.1 Quarto\nQuarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.",
+    "crumbs": [
+      "R과 IDE",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R과 IDE</span>"
+    ]
+  },
+  {
+    "objectID": "2_1_shiny.html#running-code",
+    "href": "2_1_shiny.html#running-code",
+    "title": "2  R과 IDE",
+    "section": "2.2 Running Code",
+    "text": "2.2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed).\n이상일 이상일\n이상일",
+    "crumbs": [
+      "R과 IDE",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>R과 IDE</span>"
+    ]
+  },
+  {
+    "objectID": "2_2.html",
+    "href": "2_2.html",
+    "title": "3  R과 IDE",
+    "section": "",
+    "text": "3.1\n이상일 이상일 이상일 이상일\n이상일\n이상일",
+    "crumbs": [
+      "R과 IDE",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>R과 IDE</span>"
+    ]
+  }
+]
