@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.18">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<meta name="author" content="이상일(서울대학교 지리교육과)">
 <title>9&nbsp; 수집하기 – R 활용 데이터사이언스</title>
 <style>
 /* Default styles provided by pandoc.
@@ -297,12 +296,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">저자</div>
-    <div class="quarto-title-meta-contents">
-             <p>이상일(서울대학교 지리교육과) </p>
-          </div>
-  </div>
     
   
     <div>
@@ -1292,8 +1285,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span>  <span class="fu"><a href="https://echarts4r.john-coene.com/reference/e_line.html">e_line</a></span><span class="op">(</span><span class="va">index</span><span class="op">)</span> <span class="op">|&gt;</span> </span>
 <span>  <span class="fu"><a href="https://echarts4r.john-coene.com/reference/e-tooltip.html">e_tooltip</a></span><span class="op">(</span>trigger <span class="op">=</span> <span class="st">"axis"</span><span class="op">)</span></span></code></pre></div><button title="클립보드 복사" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div class="echarts4r html-widget html-fill-item" id="htmlwidget-a492cd6dea27436a8c16" style="width:100%;height:500px;"></div>
-<script type="application/json" data-for="htmlwidget-a492cd6dea27436a8c16">{"x":{"theme":"","tl":false,"draw":true,"renderer":"canvas","events":[],"buttons":[],"opts":{"yAxis":[{"show":true}],"xAxis":[{"data":["2015","2016","2017","2018","2019","2020","2021","2022","2023"],"type":"category","boundaryGap":true}],"legend":{"data":["종로구"]},"series":[{"data":[{"value":["2015","1.1114206"]},{"value":["2016","1.0766989"]},{"value":["2017","1.0761595"]},{"value":["2018","1.0902399"]},{"value":["2019","1.0563815"]},{"value":["2020","0.9858794"]},{"value":["2021","0.9728141"]},{"value":["2022","0.9651754"]},{"value":["2023","0.9324705"]}],"yAxisIndex":0,"xAxisIndex":0,"name":"종로구","type":"line","coordinateSystem":"cartesian2d"}],"tooltip":{"trigger":"axis"}},"dispose":true},"evals":[],"jsHooks":[]}</script>
+<div class="echarts4r html-widget html-fill-item" id="htmlwidget-fd3a74178be41a56a75c" style="width:100%;height:500px;"></div>
+<script type="application/json" data-for="htmlwidget-fd3a74178be41a56a75c">{"x":{"theme":"","tl":false,"draw":true,"renderer":"canvas","events":[],"buttons":[],"opts":{"yAxis":[{"show":true}],"xAxis":[{"data":["2015","2016","2017","2018","2019","2020","2021","2022","2023"],"type":"category","boundaryGap":true}],"legend":{"data":["종로구"]},"series":[{"data":[{"value":["2015","1.1114206"]},{"value":["2016","1.0766989"]},{"value":["2017","1.0761595"]},{"value":["2018","1.0902399"]},{"value":["2019","1.0563815"]},{"value":["2020","0.9858794"]},{"value":["2021","0.9728141"]},{"value":["2022","0.9651754"]},{"value":["2023","0.9324705"]}],"yAxisIndex":0,"xAxisIndex":0,"name":"종로구","type":"line","coordinateSystem":"cartesian2d"}],"tooltip":{"trigger":"axis"}},"dispose":true},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <p>이 모든 과정을 함수로 만들고, Base R의 <code>read_line()</code> 함수를 활용하면 초보적인 상호작용형 도구를 만들 수 있다.</p>
@@ -1418,11 +1411,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <pre><code># A tibble: 5 × 5
   title                                   originallink link  description pubDate
   &lt;chr&gt;                                   &lt;chr&gt;        &lt;chr&gt; &lt;chr&gt;       &lt;chr&gt;  
-1 【기자수첩】수도권 반발 속 막 오른 공공기관 2차 이전… 대구·경북의… http://www.… http… "'사람이 가지 않… Fri, 0…
-2 홍천군농업기술센터 '2026년 농촌지도 사업 현장 평가회' 개최…… https://www… http… "이번 현장 평가회… Fri, 0…
-3 청도군의회, 제320회 제1차 정례회 개회···결산 심사 및 대중교통… https://www… http… "전문가들은 군 단… Fri, 0…
-4 국가유산청장, 청도 운문사 찾았다…&amp;quot;문화유산 활용해 지역 활… https://www… http… "문화유산을 활용한… Fri, 0…
-5 충남도, 여당에 석탄화력 폐지 지역·노동자 실질적 지원책 촉구…… http://www.… http… "지역 &lt;b&gt;소멸&lt;… Fri, 0…</code></pre>
+1 &amp;quot;고향사랑기부 세액공제 확대…법인 기부도 추진&amp;quot;…… https://new… http… "정부가 지역&lt;b&gt;… Fri, 0…
+2 우리도 이러다 일본처럼 되면 어쩌나…‘450만원’ 자리도 완판된 불꽃… https://www… http… "일본의 &lt;b&gt;지방… Fri, 0…
+3 삼척시 인구 곧 5만 명대, &amp;quot;뒤늦은 시책 아쉽다&amp;quot;… https://www… http… "&lt;b&gt;지방 소멸&lt;… Fri, 0…
+4 강릉시 공공기관 유치위원회 첫발 &amp;quot;지역 &lt;b&gt;소멸&lt;/b&gt; 사… https://www… http… "이어 정부는 국토… Fri, 0…
+5 [리포트] 삼척시 인구 곧 5만 명대, &amp;quot;뒤늦은 시책 아쉽다… https://chm… http… "&lt;b&gt;지방 소멸&lt;… Fri, 0…</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">

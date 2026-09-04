@@ -1,6 +1,5 @@
 ---
 title: "시각화하기"
-author: 이상일(서울대학교 지리교육과)
 date-modified: last-modified
 number-sections: true
 format: 
