@@ -262,8 +262,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li>
 <a href="#r%EA%B3%BC-rstudio-%EC%84%A4%EC%B9%98" id="toc-r과-rstudio-설치" class="nav-link" data-scroll-target="#r%EA%B3%BC-rstudio-%EC%84%A4%EC%B9%98"><span class="header-section-number">1.1</span> R과 RStudio 설치</a>
   <ul class="collapse">
-<li><a href="#r%EC%9D%98-%EC%84%A4%EC%B9%98" id="toc-r의-설치" class="nav-link" data-scroll-target="#r%EC%9D%98-%EC%84%A4%EC%B9%98"><span class="header-section-number">1.1.1</span> R의 설치</a></li>
-  <li><a href="#rstudio%EC%9D%98-%EC%84%A4%EC%B9%98" id="toc-rstudio의-설치" class="nav-link" data-scroll-target="#rstudio%EC%9D%98-%EC%84%A4%EC%B9%98"><span class="header-section-number">1.1.2</span> RStudio의 설치</a></li>
+<li><a href="#r-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0" id="toc-r-설치하기" class="nav-link" data-scroll-target="#r-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0"><span class="header-section-number">1.1.1</span> R 설치하기</a></li>
+  <li><a href="#r%EC%9D%98-%EC%84%A4%EC%B9%98" id="toc-r의-설치" class="nav-link" data-scroll-target="#r%EC%9D%98-%EC%84%A4%EC%B9%98"><span class="header-section-number">1.1.2</span> R의 설치</a></li>
+  <li><a href="#rstudio%EC%9D%98-%EC%84%A4%EC%B9%98" id="toc-rstudio의-설치" class="nav-link" data-scroll-target="#rstudio%EC%9D%98-%EC%84%A4%EC%B9%98"><span class="header-section-number">1.1.3</span> RStudio의 설치</a></li>
   </ul>
 </li>
   <li>
@@ -304,7 +305,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">2026년 9월 4일</p>
+      <p class="date-modified">2026년 9월 6일</p>
     </div>
   </div>
     
@@ -336,36 +337,40 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </section><section id="r과-rstudio-설치" class="level2" data-number="1.1"><h2 data-number="1.1" class="anchored" data-anchor-id="r과-rstudio-설치">
 <span class="header-section-number">1.1</span> R과 RStudio 설치</h2>
-<p>프로그램을 다운로드하기 위해 다음의 <a href="https://posit.co/download/rstudio-desktop/">웹사이트</a>로 이동한다. 여기는 RStudio를 만든 <a href="https://posit.co/">posit</a>(과거에는 회사명 자체도 RStudio였음)이라는 회사가 관리하는 RStudio Desktop 다운로드 페이지이다.</p>
-<p>그러면 <a href="#fig-install-rstudio" class="quarto-xref">그림&nbsp;<span>1.1</span></a> 과 같이 R과 RStudio를 설치할 수 있는 화면이 나타날 것이다.</p>
-<div id="fig-install-rstudio" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure"><div aria-describedby="fig-install-rstudio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="https://sangillee.snu.ac.kr/data_science/images/R_RStudio_Install.PNG" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="그림&nbsp;1.1: 다운로드 화면"><img src="https://sangillee.snu.ac.kr/data_science/images/R_RStudio_Install.PNG" class="img-fluid figure-img"></a>
+<section id="r-설치하기" class="level3" data-number="1.1.1"><h3 data-number="1.1.1" class="anchored" data-anchor-id="r-설치하기">
+<span class="header-section-number">1.1.1</span> R 설치하기</h3>
+<p>프로그램을 다운로드하기 위해 다음의 <a href="https://posit.co/download/rstudio-desktop/">웹사이트</a>로 이동한다. 여기는 RStudio를 만든 <a href="https://posit.co/">posit</a>(과거</p>
+</section><section id="r의-설치" class="level3" data-number="1.1.2"><h3 data-number="1.1.2" class="anchored" data-anchor-id="r의-설치">
+<span class="header-section-number">1.1.2</span> R의 설치</h3>
+<p><a href="https://cran.rstudio.com/">CRAN(The Comprehensive R Archive Network)</a>을 통해 R을 설치할 수 있다. CRAN은 R의 핵심 소프트웨어 저장소(software repository)이다. R 프로그램 자체의 과거와 현재의 버전들 뿐만 아니라 수많은 R 패키지(package)(현재 대략 20,000개)가 모여 있는 곳이다. 1997년 Kurt Hornik와 Friedrich Leisch에 의해 처음 만들어졌으며, 현재에도 Hornik와 많은 자원봉사자들에 의해 운영되고 있다. 자세한 사항은 <a href="https://en.wikipedia.org/wiki/R_package#Comprehensive_R_Archive_Network_(CRAN)">Wikipedia</a>를 참조할 수 있다.</p>
+<p>다음의 순서로 R을 설치한다.</p>
+<ul>
+<li><p><a href="https://cran.rstudio.com/">CRAN(The Comprehensive R Archive Network)</a>에 접속한다.</p></li>
+<li>
+<p>자신의 운영체계에 맞는 R의 최신 버전을 다운로드하고 자신의 디바이스에 설치한다. 윈도우 사용자라면 다음과 같이 하면된다.</p>
+<ul>
+<li>Download R for Window &gt; base &gt; Download R-4.6.1 for Windows를 선택한다.</li>
+</ul>
+</li>
+<li><p>다운로드된 파일을 클릭하여 R을 설치한다.</p></li>
+</ul>
+<p>설치가 끝난 뒤 R을 실행하면 아래와 같은 GUI가 열리는 것을 확인할 수 있다. 이 RGui에서 작업을 하는 것도 가능하기는 하다. 그러나 보통의 경우는 RStudio라는 외부의 IDE를 통해 R을 구동한다.</p>
+<div id="fig-RGui" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure"><div aria-describedby="fig-RGui-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="https://sangillee.snu.ac.kr/2025_Geospatial_Edu/images/clipboard-2452033544.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="그림&nbsp;1.1: R의 GUI"><img src="https://sangillee.snu.ac.kr/2025_Geospatial_Edu/images/clipboard-2452033544.png" class="img-fluid figure-img"></a>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-install-rstudio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-그림&nbsp;1.1: 다운로드 화면
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-RGui-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;1.1: R의 GUI
 </figcaption></figure>
 </div>
-<section id="r의-설치" class="level3" data-number="1.1.1"><h3 data-number="1.1.1" class="anchored" data-anchor-id="r의-설치">
-<span class="header-section-number">1.1.1</span> R의 설치</h3>
-<p>왼쪽의 다운로드 바를 클릭하면 <a href="https://cran.rstudio.com/">CRAN(The Comprehensive R Archive Network)</a>으로 이동한다. 자신의 운영체계에 맞는 R의 최신 버전을 다운로드하고 자신의 디바이스에 설치한다. 이 다큐먼트 작성 시점 기준으로 R의 최신 버전은 4.5.1이다.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-노트
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>CRAN은 R의 핵심 소프트웨어 저장소(software repository)이다. R 프로그램 자체의 과거와 현재의 버전들 뿐만 아니라 수많은 R 패키지(package)(현재 대략 20,000개)가 모여 있는 곳이다. 1997년 Kurt Hornik와 Friedrich Leisch에 의해 처음 만들어졌으며, 현재에도 Hornik와 많은 자원봉사자들에 의해 운영되고 있다. 자세한 사항은 <a href="https://en.wikipedia.org/wiki/R_package#Comprehensive_R_Archive_Network_(CRAN)">Wikipedia</a>를 참조할 수 있다.</p>
-</div>
-</div>
-</section><section id="rstudio의-설치" class="level3" data-number="1.1.2"><h3 data-number="1.1.2" class="anchored" data-anchor-id="rstudio의-설치">
-<span class="header-section-number">1.1.2</span> RStudio의 설치</h3>
-<p>R의 지배적인 IDE(Integrated Development Environment, 통합개발환경)인 RStudio를 설치한다. 다시 원래의 다운로드 페이지로 돌아와, 오른편의 다운로드 바를 클릭하면 윈도우즈용 RStudio의 파일을 다운로드할 수 있다. 스크롤 다운하면 다른 운영체계를 위한 RStudio를 다운로드할 수 있다. 다운받은 RStudio를 자신의 디바이스에 설치한다. 이 다큐먼트 작성 시점 기준으로 RStudio의 최신 버전은 2025년 5월 1일에 발표된 2025.05.1+513이다.</p>
-</section></section><section id="rstudio-둘러보기" class="level2" data-number="1.2"><h2 data-number="1.2" class="anchored" data-anchor-id="rstudio-둘러보기">
+</section><section id="rstudio의-설치" class="level3" data-number="1.1.3"><h3 data-number="1.1.3" class="anchored" data-anchor-id="rstudio의-설치">
+<span class="header-section-number">1.1.3</span> RStudio의 설치</h3>
+<p>R의 지배적인 IDE(Integrated Development Environment, 통합개발환경)인 RStudio를 설치한다. <a href="https://posit.co/">Studio</a>를 공급하고 있는 posit이라는 회사의 홈페이지를 통해 다운로드할 수 있다. 다음의 절차를 따른다.</p>
+<ul>
+<li><p>RStudio 다운로드 <a href="https://posit.co/downloads">사이트</a>에 접속한다.</p></li>
+<li><p>DOWNLOAD RSTUDIO를 클릭한다.</p></li>
+<li><p>자신의 운영체계에 맞는 RStudio 최신 버전을 다운로드하여 자신의 디바이스에 설치한다. 윈도우 사용자라면 맨 상단에 있는 Windows 11 플랫폼의 실행파일을 다운로드 한다.</p></li>
+</ul></section></section><section id="rstudio-둘러보기" class="level2" data-number="1.2"><h2 data-number="1.2" class="anchored" data-anchor-id="rstudio-둘러보기">
 <span class="header-section-number">1.2</span> RStudio 둘러보기</h2>
 <section id="창pane-패인" class="level3" data-number="1.2.1"><h3 data-number="1.2.1" class="anchored" data-anchor-id="창pane-패인">
 <span class="header-section-number">1.2.1</span> 창(pane, 패인)</h3>
@@ -524,7 +529,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <p>Output 창의 Files 탭을 누르면, 다양한 기본 파일들이 해당 폴드에 생성되었음을 확인할 수 있다. 가장 중요한 파일은 .RProj라는 확장자를 가진 파일이다. 나중에 R 외부에서 이 파일을 더블클릭하면 R 프로젝트를 열 수 있다.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -533,7 +538,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse show">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
 <p>R 외부의 파일 관리 시스템(윈도우즈의 경우 파일 탐색기)를 사용하지 말고, Output 창의 Files 탭을 사용하는 것이 훨씬 유용하다. 파일 탐색기에서 제공하는 거의 대부분의 기능을 제공한다.</p>
 </div>

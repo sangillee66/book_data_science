@@ -37,23 +37,37 @@ Mac: 프로젝트 폴더 이름 설정만 잘 신경쓰면 된다.
 
 ## R과 RStudio 설치
 
-프로그램을 다운로드하기 위해 다음의 [웹사이트](https://posit.co/download/rstudio-desktop/)로 이동한다. 여기는 RStudio를 만든 [posit](https://posit.co/)(과거에는 회사명 자체도 RStudio였음)이라는 회사가 관리하는 RStudio Desktop 다운로드 페이지이다.
+### R 설치하기
 
-그러면 @fig-install-rstudio 과 같이 R과 RStudio를 설치할 수 있는 화면이 나타날 것이다.
-
-![다운로드 화면](https://sangillee.snu.ac.kr/data_science/images/R_RStudio_Install.PNG){#fig-install-rstudio}
+프로그램을 다운로드하기 위해 다음의 [웹사이트](https://posit.co/download/rstudio-desktop/)로 이동한다. 여기는 RStudio를 만든 [posit](https://posit.co/)(과거
 
 ### R의 설치
 
-왼쪽의 다운로드 바를 클릭하면 [CRAN(The Comprehensive R Archive Network)](https://cran.rstudio.com/)으로 이동한다. 자신의 운영체계에 맞는 R의 최신 버전을 다운로드하고 자신의 디바이스에 설치한다. 이 다큐먼트 작성 시점 기준으로 R의 최신 버전은 4.5.1이다.
+[CRAN(The Comprehensive R Archive Network)](https://cran.rstudio.com/)을 통해 R을 설치할 수 있다. CRAN은 R의 핵심 소프트웨어 저장소(software repository)이다. R 프로그램 자체의 과거와 현재의 버전들 뿐만 아니라 수많은 R 패키지(package)(현재 대략 20,000개)가 모여 있는 곳이다. 1997년 Kurt Hornik와 Friedrich Leisch에 의해 처음 만들어졌으며, 현재에도 Hornik와 많은 자원봉사자들에 의해 운영되고 있다. 자세한 사항은 [Wikipedia](https://en.wikipedia.org/wiki/R_package#Comprehensive_R_Archive_Network_(CRAN))를 참조할 수 있다.
 
-::: callout-note
-CRAN은 R의 핵심 소프트웨어 저장소(software repository)이다. R 프로그램 자체의 과거와 현재의 버전들 뿐만 아니라 수많은 R 패키지(package)(현재 대략 20,000개)가 모여 있는 곳이다. 1997년 Kurt Hornik와 Friedrich Leisch에 의해 처음 만들어졌으며, 현재에도 Hornik와 많은 자원봉사자들에 의해 운영되고 있다. 자세한 사항은 [Wikipedia](https://en.wikipedia.org/wiki/R_package#Comprehensive_R_Archive_Network_(CRAN))를 참조할 수 있다.
-:::
+다음의 순서로 R을 설치한다.
+
+- [CRAN(The Comprehensive R Archive Network)](https://cran.rstudio.com/)에 접속한다.
+
+- 자신의 운영체계에 맞는 R의 최신 버전을 다운로드하고 자신의 디바이스에 설치한다. 윈도우 사용자라면 다음과 같이 하면된다.
+
+  - Download R for Window \> base \> Download R-4.6.1 for Windows를 선택한다.
+
+- 다운로드된 파일을 클릭하여 R을 설치한다.
+
+설치가 끝난 뒤 R을 실행하면 아래와 같은 GUI가 열리는 것을 확인할 수 있다. 이 RGui에서 작업을 하는 것도 가능하기는 하다. 그러나 보통의 경우는 RStudio라는 외부의 IDE를 통해 R을 구동한다.
+
+![R의 GUI](https://sangillee.snu.ac.kr/2025_Geospatial_Edu/images/clipboard-2452033544.png){#fig-RGui}
 
 ### RStudio의 설치
 
-R의 지배적인 IDE(Integrated Development Environment, 통합개발환경)인 RStudio를 설치한다. 다시 원래의 다운로드 페이지로 돌아와, 오른편의 다운로드 바를 클릭하면 윈도우즈용 RStudio의 파일을 다운로드할 수 있다. 스크롤 다운하면 다른 운영체계를 위한 RStudio를 다운로드할 수 있다. 다운받은 RStudio를 자신의 디바이스에 설치한다. 이 다큐먼트 작성 시점 기준으로 RStudio의 최신 버전은 2025년 5월 1일에 발표된 2025.05.1+513이다.
+R의 지배적인 IDE(Integrated Development Environment, 통합개발환경)인 RStudio를 설치한다. [Studio](https://posit.co/)를 공급하고 있는 posit이라는 회사의 홈페이지를 통해 다운로드할 수 있다. 다음의 절차를 따른다.
+
+- RStudio 다운로드 [사이트](https://posit.co/downloads)에 접속한다.
+
+- DOWNLOAD RSTUDIO를 클릭한다.
+
+- 자신의 운영체계에 맞는 RStudio 최신 버전을 다운로드하여 자신의 디바이스에 설치한다. 윈도우 사용자라면 맨 상단에 있는 Windows 11 플랫폼의 실행파일을 다운로드 한다.
 
 ## RStudio 둘러보기
 

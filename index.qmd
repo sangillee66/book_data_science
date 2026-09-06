@@ -9,3 +9,65 @@
 - 심화 주제
 
 이곳저곳에 흩어져 있던 다큐먼트를 엮은 것이어서 아직 짜임새와 체계성이 부족하지만 지속적인 갱신을 통해 완성해 나갈 계획이다.
+
+R을 활용한 데이터사이언스 일반에 대해서는 아래의 웹북들을 참고할 수 있다. 특히 첫 번째 서적은 이 분야의 바이블로 꼽힌다.
+
+- Wickham, Hadley, Mine Çetinkaya-Rundel, and Garrett Grolemund, 2023, [*R for Data Science: Import, Tidy, Transform, Visualize, and Model Data*](https://r4ds.hadley.nz/)*,* 2nd edition, Boston: O’Reilly. (김영우 옮김, 2026, [R을 활용한 데이터 과학: 데이터 불러오기, 정돈하기, 변형하기, 시각화하기](https://www.insightbook.co.kr/R-2-2f6863f609e780b283c7dc868b5fdabe), 인사이트, 서울)
+
+- Baumer, Benjamin, Daniel T. Kaplan, and Nicholas J. Horton. 2024. [*Modern Data Science with R*](https://mdsr-book.github.io/mdsr3e/), 3rd edition, Boca Raton: CRC Press.
+
+- Irizarry, Rafael A. 2024. [*Introduction to Data Science: Data Wrangling and Visualization with R*](https://rafalab.dfci.harvard.edu/dsbook-part-1/). 2nd edition, Boca Raton: CRC Press.
+
+- Bonnell, Jerry, and Mitsunori Ogihara. 2023. [*Exploring Data Science with R and the Tidyverse*](https://ds4world.cs.miami.edu/). 1st edition. Chapman; Hall/CRC.
+
+- Timbers, Tiffany, Trevor Campbell, and Melissa Lee. 2024. [*Data Science: A First Introduction*](https://datasciencebook.ca/). 1st edition. Boca Raton: Chapman; Hall/CRC.
+
+- Hansjörg Neth. 2025. [Introduction to Data Science](https://bookdown.org/hneth/i2ds/), University of Konstanz, The Netherlands.
+
+- Hansjörg Neth. 2025. [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/), University of Konstanz, The Netherlands.
+
+- Estrellado, Ryan A., Emily A. Freer, Joshua M. Rosenberg, and Isabella C. Velásquez. 2024. *Data Science in Education Using R*. 2nd ed. <https://datascienceineducation.com/>.
+
+- 김길환, 2024, [R 프로그래밍 3판](https://kilhwan.github.io/rprogramming/), 웹북
+
+- 한국 R 사용자회, [데이터 과학을 지탱하는 기본기](https://r2bit.com/book_analytics/), 웹북
+
+- 김하성, 2021, [데이터 사이언스를 위한 R 프로그래밍](https://greendaygh.github.io/Rprog2021/), 웹북
+
+- 김하성, 2022, [한국생명공학연구원 연구데이터 분석과정 R](https://greendaygh.github.io/kribbr2022/), 웹북
+
+R을 활용한 공간데이터사이언스에 대해서는 아래의 웹북들을 참고할 수 있다. 특히 첫 번째 서적은 이 분야의 바이블로 꼽힌다.
+
+- Pebesma, Edzer, and Roger Bivand. 2023. [*Spatial Data Science: With Applications in R*](https://r-spatial.org/book/). 1st edition. Boca Raton: CRC. (이상일 옮김, 2026, [공간데이터사이언스: R 프로그래밍 예제](https://www.purungil.com/books/637), 서울, 푸른길)
+
+- Lovelace, Robin, Jakub Nowosad, and Jannes Muenchow. 2025. [*Geocomputation with R*](https://r.geocompx.org/index.html). 2nd edition. Boca Raton: CRC.
+
+- Dorman, Michael, Anita Graser, Jakub Nowosad, and Robin Lovelace. 2025. [*Geocomputation with Python*](https://py.geocompx.org/). 1st edition. Chapman; Hall/CRC.
+
+- Wimberly, Michael C. 2023. [*Geographic Data Science with R: Visualizing and Analyzing Environmental Change*](https://bookdown.org/mcwimberly/gdswr-book/). 1st edition. Boca Raton London New York: Chapman; Hall/CRC.
+
+- Anselin, Luc. 2024. [*An Introduction to Spatial Data Science with GeoDa: Volume 1: Exploring Spatial Data*](https://lanselin.github.io/introbook_vol1/). 1st edition. Boca Raton, FL: Chapman; Hall/CRC.
+
+- Anselin, Luc. 2024. [*An Introduction to Spatial Data Science with GeoDa: Volume 2: Clustering Spatial Data*](https://lanselin.github.io/introbook_vol2/). 1st edition. Boca Raton, FL: Chapman; Hall/CRC.
+
+- Rey, Sergio, Dani Arribas-Bel, and Levi John Wolf. 2023. [*Geographic Data Science with Python*](https://geographicdata.science/book/intro.html). 1st edition. Boca Raton: CRC.
+
+- Anselin, Luc, Grant Morrison, Angela Li, and Karina Acosta. 2023. *Hands-on Spatial Data Science with R*. [https://spatialanalysis.github.io/handsonspatialdata/index.html](https://spatialanalysis.github.io/handsonspatialdata/).
+
+- Sabbata, Stefano De. 2024. *R for Geographic Data Science*. <https://sdesabbata.github.io/r-for-geographic-data-science/>.
+
+- Comber, Lex. 2024. *GeoComputation and Spatial Analysis Practicals*. <https://bookdown.org/lexcomber/GEOG3195/>.
+
+- Comber, Lex. 2025. Big Data & Consumer Analytics - RStudio Practicals. <https://bookdown.org/lexcomber/GEOG5917/>
+
+- Comber, Lex. 2023. Digital Geographies - RStudio Practicals. <https://bookdown.org/lexcomber/GEOG1400/>
+
+- Davis, Jerry, and SFSU Institute for Geographic Information Science. 2024. *Introduction to Environmental Data Science*. <https://bookdown.org/igisc/EnvDataSci/>.
+
+- Dorman, Michael. 2023. *Introduction to Spatial Data Programming with R*. <https://geobgu.xyz/r/>.
+
+- Spatial Data Science with R. <https://rspatial.org/raster/>.
+
+- Spatial Data Science with R and “terra”. <https://rspatial.org/>.
+
+세부 분야별 웹북 참고문헌을 보고 싶다면 <https://sangillee.snu.ac.kr/r_web_book.html>를 참고하라.
